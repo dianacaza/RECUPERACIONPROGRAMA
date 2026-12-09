@@ -1,0 +1,43 @@
+{
+  "fecha_local": "2026-12-07",
+  "zona_horaria": "America/Mexico_City",
+  "pruebas": [
+    {
+      "nombre": "puerto_automatico_sin_navegador",
+      "resultado": "CORRECTO",
+      "puerto": 40809
+    },
+    {
+      "nombre": "solicitud_http",
+      "ruta": "/",
+      "estado_http": 200,
+      "resultado": "CORRECTO"
+    },
+    {
+      "nombre": "solicitud_http",
+      "ruta": "/../.env.example",
+      "estado_http": 404,
+      "resultado": "CORRECTO"
+    },
+    {
+      "nombre": "solicitud_http",
+      "ruta": "/scripts/iniciar_interfaz.py",
+      "estado_http": 404,
+      "resultado": "CORRECTO"
+    },
+    {
+      "nombre": "puerto_ocupado",
+      "codigo_salida": 1,
+      "mensaje": "ERROR: el puerto 40809 está ocupado. Prueba: python3 scripts/iniciar_interfaz.py --port 8001",
+      "resultado": "CORRECTO"
+    },
+    {
+      "nombre": "cierre_ctrl_c",
+      "codigo_salida": 0,
+      "proceso_finalizado": true,
+      "resultado": "CORRECTO"
+    }
+  ],
+  "url_prueba": "http://127.0.0.1:40809",
+  "resultado": "CORRECTO"
+}

@@ -1,0 +1,55 @@
+{
+  "fecha_local": "2026-12-07",
+  "zona_horaria": "America/Mexico_City",
+  "alcance": "Interfaz local en navegador; no demuestra integracion FastAPI, MySQL ni motor academico Haskell.",
+  "pruebas": [
+    {
+      "caso": "Alta, edicion y busqueda por matricula de estudiante ficticio",
+      "resultado": "CORRECTO"
+    },
+    {
+      "caso": "Persistencia de estudiante y notas tras recargar",
+      "resultado": "CORRECTO"
+    },
+    {
+      "caso": "Notas 88, 90 y 92 con pesos 30, 30 y 40",
+      "esperado": 90.2,
+      "observado": 90.2,
+      "resultado": "CORRECTO"
+    },
+    {
+      "caso": "Eliminar el estudiante de prueba y sus notas",
+      "resultado": "CORRECTO"
+    },
+    {
+      "caso": "Crear materia y actividad con peso 100; rechazar actividad adicional con peso 1",
+      "resultado": "CORRECTO"
+    },
+    {
+      "caso": "Eliminar materia de prueba y su actividad",
+      "resultado": "CORRECTO"
+    },
+    {
+      "caso": "Exportar CSV filtrado por matricula 2026001 y Matematicas",
+      "filas_datos": 1,
+      "promedio": 78.5,
+      "resultado": "CORRECTO"
+    },
+    {
+      "caso": "Menu movil abrir, Escape, retorno de foco y ausencia de desborde horizontal",
+      "resultado": "CORRECTO"
+    },
+    {
+      "caso": "Registro de consola al terminar",
+      "errores_observados": 0,
+      "resultado": "CORRECTO"
+    },
+    {
+      "caso": "Restaurar ejemplos",
+      "resultado": "NO_EJECUTADO",
+      "motivo": "Revision automatica rechazo el restablecimiento; se conservo el almacenamiento local."
+    }
+  ],
+  "captura": "interfaz.jpg",
+  "servidor_de_pruebas": "Detenido limpiamente con Ctrl+C; puerto 8000 disponible para iniciar de nuevo, salvo que otro proceso lo use."
+}

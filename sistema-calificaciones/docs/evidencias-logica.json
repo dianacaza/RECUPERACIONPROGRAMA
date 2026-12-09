@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-07",
+  "archivo": "frontend/app.js",
+  "metodo": "Node.js vm con DOM mínimo simulado; sin ejecución de navegador en esta comprobación",
+  "resultado": "correcto",
+  "casos": [
+    {
+      "caso": "Datos ficticios iniciales",
+      "esperado": "12 estudiantes, 4 materias, 12 actividades; esquema válido",
+      "verificado": true
+    },
+    {
+      "caso": "Resumen inicial",
+      "esperado": "144 notas posibles, 9 notas pendientes, 39 resultados completos por materia",
+      "verificado": true
+    },
+    {
+      "caso": "Estudiante con notas ausentes",
+      "esperado": "Promedio final pendiente",
+      "verificado": true
+    },
+    {
+      "caso": "Todas las notas de una materia iguales a cero",
+      "esperado": "Resultado completo válido con promedio 0",
+      "verificado": true
+    },
+    {
+      "caso": "Eliminar una nota",
+      "esperado": "Resultado incompleto y promedio null",
+      "verificado": true
+    },
+    {
+      "caso": "Ponderación total de 99%",
+      "esperado": "Resultado pendiente aunque todas las notas estén presentes",
+      "verificado": true
+    },
+    {
+      "caso": "Lista vacía de estudiantes",
+      "esperado": "Promedio null y cero notas posibles",
+      "verificado": true
+    },
+    {
+      "caso": "Menú móvil en DOM mínimo",
+      "esperado": "Cerrado inert=true; abierto inert=false y foco primer botón; cierre devuelve foco; escritorio inert=false",
+      "verificado": true
+    },
+    {
+      "caso": "Tipos de actividad",
+      "esperado": "Práctica y Otra disponibles, además de los cuatro tipos anteriores",
+      "verificado": true
+    }
+  ],
+  "limites": "La simulación de DOM comprueba funciones de estado y foco; el comportamiento real de Tab, Escape, tamaños y lector de pantalla requiere comprobación en navegador."
+}

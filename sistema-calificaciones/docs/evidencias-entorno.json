@@ -1,0 +1,97 @@
+{
+  "fecha": "2026-12-07T12:47:48-06:00",
+  "diagnostico_base": "CORRECTO",
+  "alcance": "Preparación base; no valida el sistema completo ni la base de datos.",
+  "comprobaciones": [
+    {
+      "nombre": "Sistema operativo",
+      "estado": "INFO",
+      "detalle": "Linux Mint 22.3",
+      "obligatorio": false
+    },
+    {
+      "nombre": "Python",
+      "estado": "OK",
+      "detalle": "3.12.3",
+      "obligatorio": true
+    },
+    {
+      "nombre": "Entorno virtual",
+      "estado": "OK",
+      "detalle": "/home/isai/Documents/Codex/2026-12-07/files-pasted-by-the-user-prompt/outputs/sistema-calificaciones/.venv",
+      "obligatorio": true
+    },
+    {
+      "nombre": "pip",
+      "estado": "OK",
+      "detalle": "pip 24.0 from /home/isai/Documents/Codex/2026-12-07/files-pasted-by-the-user-prompt/outputs/sistema-calificaciones/.venv/lib/python3.12/site-packages/pip (python 3.12)",
+      "obligatorio": true
+    },
+    {
+      "nombre": "GHC",
+      "estado": "OK",
+      "detalle": "9.4.7",
+      "obligatorio": true
+    },
+    {
+      "nombre": "Cabal",
+      "estado": "OK",
+      "detalle": "3.8.1.0",
+      "obligatorio": true
+    },
+    {
+      "nombre": "VS Code",
+      "estado": "OK",
+      "detalle": "1.123.0",
+      "obligatorio": false
+    },
+    {
+      "nombre": "Git",
+      "estado": "OK",
+      "detalle": "git version 2.43.0",
+      "obligatorio": false
+    },
+    {
+      "nombre": "Python → Haskell",
+      "estado": "OK",
+      "detalle": "GHC compiló; Python ejecutó el binario y recibió 55.",
+      "obligatorio": true
+    },
+    {
+      "nombre": "Cliente SQL",
+      "estado": "INFO",
+      "detalle": "/usr/bin/mysql  Ver 15.1 Distrib 10.11.14-MariaDB, for debian-linux-gnu (x86_64) using  EditLine wrapper",
+      "obligatorio": false
+    },
+    {
+      "nombre": "Requisito MySQL",
+      "estado": "PENDIENTE",
+      "detalle": "El cliente detectado es MariaDB. El requisito MySQL sigue sin validar.",
+      "obligatorio": false
+    },
+    {
+      "nombre": "XAMPP",
+      "estado": "PENDIENTE",
+      "detalle": "No localizado en las rutas habituales.",
+      "obligatorio": false
+    },
+    {
+      "nombre": "Conexión de base de datos",
+      "estado": "PENDIENTE",
+      "detalle": "No se intentó conectar ni se leyeron credenciales. Se verificará en la etapa 4.",
+      "obligatorio": false
+    },
+    {
+      "nombre": "fastapi",
+      "estado": "PENDIENTE",
+      "detalle": "Se instalará y fijará su versión en la etapa 5.",
+      "obligatorio": false
+    },
+    {
+      "nombre": "uvicorn",
+      "estado": "PENDIENTE",
+      "detalle": "Se instalará y fijará su versión en la etapa 5.",
+      "obligatorio": false
+    }
+  ]
+}
